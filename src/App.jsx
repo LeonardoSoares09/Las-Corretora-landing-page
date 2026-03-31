@@ -4,6 +4,7 @@ import Home from './pages/Home';
 import Seguros from './pages/Seguros';
 import QuemSomos from './pages/QuemSomos';
 import Sinistros from './pages/Sinistros';
+import WhatsAppButton from './components/WhatsAppButton';
 
 // Scroll to top on route change, and scroll to hash if present
 function ScrollManager() {
@@ -38,6 +39,7 @@ function App() {
         <Route path="/quem-somos" element={<QuemSomos />} />
         <Route path="/sinistros" element={<Sinistros />} />
       </Routes>
+      <WhatsAppButton />
     </BrowserRouter>
   );
 }
