@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aviso de Sinistro | Las Corretora</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary": "#ffffff",
+              "on-secondary-container": "#00743a",
+              "on-secondary-fixed": "#00210c",
+              "tertiary": "#002a27",
+              "surface-variant": "#e0e3e6",
+              "primary": "#002743",
+              "inverse-surface": "#2d3133",
+              "on-tertiary-fixed-variant": "#00504b",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed": "#001d34",
+              "primary-container": "#0a3d62",
+              "on-tertiary-fixed": "#00201e",
+              "on-surface-variant": "#42474e",
+              "on-secondary-fixed-variant": "#005228",
+              "tertiary-fixed-dim": "#91d2cb",
+              "background": "#f7f9fd",
+              "tertiary-container": "#00423e",
+              "surface-container-high": "#e6e8eb",
+              "on-primary-container": "#80a8d3",
+              "surface-container": "#eceef1",
+              "on-primary-fixed-variant": "#1d496f",
+              "on-error": "#ffffff",
+              "error": "#ba1a1a",
+              "surface-bright": "#f7f9fd",
+              "surface-dim": "#d8dadd",
+              "inverse-primary": "#a2caf7",
+              "inverse-on-surface": "#eff1f4",
+              "outline": "#72777f",
+              "surface-container-highest": "#e0e3e6",
+              "primary-fixed": "#cfe5ff",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-container": "#6fb0a9",
+              "on-background": "#191c1e",
+              "secondary-container": "#6bfe9c",
+              "tertiary-fixed": "#adefe7",
+              "secondary-fixed": "#6bfe9c",
+              "error-container": "#ffdad6",
+              "surface-tint": "#386188",
+              "primary-fixed-dim": "#a2caf7",
+              "secondary-fixed-dim": "#4ae183",
+              "on-error-container": "#93000a",
+              "surface-container-low": "#f2f4f7",
+              "outline-variant": "#c2c7cf",
+              "on-primary": "#ffffff",
+              "surface": "#f7f9fd",
+              "secondary": "#006d37",
+              "on-surface": "#191c1e"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-nav {
+        background: rgba(0, 39, 67, 0.8);
+        backdrop-filter: blur(12px);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body antialiased">
+  <nav
+    class="fixed top-0 left-0 w-full z-50 bg-[#002743]/95 backdrop-blur-xl shadow-lg border-b border-white/5 transition-all duration-300">
+    <div class="flex justify-between items-center max-w-7xl mx-auto px-6 py-4">
+      <a href="index.html" class="flex items-center shrink-0">
+        <img src="cropped-logo-las.png" alt="Las Corretora de Seguros"
+          class="h-16 object-contain rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.15)] hover:scale-105 transition-transform border border-white/10">
+      </a>
+      <div
+        class="hidden md:flex items-center justify-center space-x-8 flex-1 font-label text-sm uppercase tracking-wider font-bold">
+        <a class="text-slate-300 hover:text-white transition-colors" href="index.html">Home</a>
+        <a class="text-slate-300 hover:text-white transition-colors" href="seguros.html">Seguros</a>
+        <a class="text-slate-300 hover:text-white transition-colors" href="quem-somos.html">Quem Somos</a>
+        <a class="text-[#6bfe9c] border-b-2 border-[#6bfe9c] pb-1 transition-colors" href="sinistros.html">Sinistros</a>
+        <a class="text-slate-300 hover:text-white transition-colors" href="seguros.html#contato">Contato</a>
+      </div>
+      <div class="hidden md:flex items-center justify-end shrink-0">
+        <a href="https://wa.me/555199545576?text=Ol%C3%A1%21%20Gostaria%20de%20receber%20uma%20cota%C3%A7%C3%A3o%20de%20seguro."
+          target="_blank"
+          class="inline-flex items-center justify-center bg-[#6bfe9c] hover:bg-[#4ae183] text-[#00210c] px-6 py-2.5 rounded-xl font-bold font-headline transition-all active:scale-95 duration-150 shadow-[0_4px_14px_0_rgba(107,254,156,0.2)]">
+          Cote Agora
+        </a>
+      </div>
+    </div>
+  </nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative overflow-hidden bg-primary px-6 pt-16 pb-24 text-white">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-container rounded-full blur-[100px] -mr-32 -mt-32 opacity-50"></div>
+<div class="relative z-10 max-w-lg">
+<h1 class="font-headline text-4xl font-extrabold tracking-tight mb-6 leading-tight">
+                    Estamos aqui por você
+                </h1>
+<p class="text-on-primary-container text-lg leading-relaxed font-body max-w-md">
+                    Aconteceu um imprevisto? Nossa equipe dedicada de sinistros assumirá o controle para que você foque no que importa.
+                </p>
+</div>
+<!-- Decorative Architectural Element -->
+<div class="mt-12 relative h-48 rounded-xl overflow-hidden shadow-2xl">
+<img alt="Architectural background" class="w-full h-full object-cover grayscale opacity-60 mix-blend-luminosity" data-alt="modern minimalist architectural interior with clean lines high ceilings and soft natural light reflecting on polished concrete" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhQgnd4zoAljzRrmdi66QqHcWrPZIYoboo7ZRlYSlQR5So_2PG5hBNUipfXNzRZqS6LT_vTnYtP8f6z9vNguK5ZOsA_c9sDso4rm04bLoTnILTgHl2fShn_Y6PsCQsz-aV39tDxwHCB_1ZTbakk7p12M4cpX8YSzo7I0nOw0EGVoFquggzveCOxmTp7bYPOs4rINivZpLyO1A0jfPo_7DNTVF6MYLrIf7CVR2AuSQnUnkEGCbVDqwKjlS3ZqYzuiRlYNl5Ci2VNXLH"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-transparent to-transparent"></div>
+</div>
+</section>
+<!-- Action Cards Section -->
+<section class="max-w-4xl mx-auto px-6 -mt-12 relative z-20 space-y-4">
+<a href="https://wa.me/555199545576?text=Ol%C3%A1%21%20Preciso%20reportar%20um%20sinistro%20de%20Autom%C3%B3vel." target="_blank" class="block bg-surface-container-high p-6 rounded-xl flex items-center justify-between group active:scale-95 hover:brightness-105 transition-all shadow-sm hover:shadow-md cursor-pointer">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 bg-white rounded-full flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-3xl" data-icon="directions_car">directions_car</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-primary">Acidente de Trânsito</h3>
+<p class="text-on-surface-variant text-xs font-label uppercase tracking-wider mt-1">Auto</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right">chevron_right</span>
+</a>
+<a href="https://wa.me/555199545576?text=Ol%C3%A1%21%20Preciso%20reportar%20um%20sinistro%20Residencial%2FEmpresarial." target="_blank" class="block bg-surface-container-high p-6 rounded-xl flex items-center justify-between group active:scale-95 hover:brightness-105 transition-all shadow-sm hover:shadow-md cursor-pointer">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 bg-white rounded-full flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-3xl" data-icon="domain">domain</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-primary">Sinistro Residencial/Empresarial</h3>
+<p class="text-on-surface-variant text-xs font-label uppercase tracking-wider mt-1">Imóvel</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right">chevron_right</span>
+</a>
+<a href="https://wa.me/555199545576?text=Ol%C3%A1%21%20Preciso%20reportar%20um%20sinistro." target="_blank" class="block bg-surface-container-high p-6 rounded-xl flex items-center justify-between group active:scale-95 hover:brightness-105 transition-all shadow-sm hover:shadow-md cursor-pointer">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 bg-white rounded-full flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-3xl" data-icon="clinical_notes">clinical_notes</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-primary">Outros Sinistros</h3>
+<p class="text-on-surface-variant text-xs font-label uppercase tracking-wider mt-1">Morte, Viagem, etc.</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right">chevron_right</span>
+</a>
+</section>
+<!-- Process Section -->
+<section class="py-20 px-6 bg-surface">
+<h2 class="font-headline text-2xl font-extrabold text-primary mb-12">Como funciona nosso amparo</h2>
+<div class="space-y-12 relative">
+<!-- Vertical Line -->
+<div class="absolute left-4 top-4 bottom-4 w-px bg-outline-variant/30"></div>
+<!-- Step 1 -->
+<div class="relative pl-12">
+<div class="absolute left-0 top-0 w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center z-10">
+<span class="text-on-secondary-container font-bold text-sm font-label">1</span>
+</div>
+<h4 class="font-headline font-bold text-primary text-lg mb-2">Aviso</h4>
+<p class="text-on-surface-variant leading-relaxed">Informe online ou por telefone. Um processo ágil começa com a clareza das informações.</p>
+</div>
+<!-- Step 2 -->
+<div class="relative pl-12">
+<div class="absolute left-0 top-0 w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center z-10">
+<span class="text-on-secondary-container font-bold text-sm font-label">2</span>
+</div>
+<h4 class="font-headline font-bold text-primary text-lg mb-2">Acolhimento</h4>
+<p class="text-on-surface-variant leading-relaxed">Gestão de documentos por nosso time de especialistas. Analisamos cada detalhe com precisão técnica.</p>
+</div>
+<!-- Step 3 -->
+<div class="relative pl-12">
+<div class="absolute left-0 top-0 w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center z-10">
+<span class="text-on-secondary-container font-bold text-sm font-label">3</span>
+</div>
+<h4 class="font-headline font-bold text-primary text-lg mb-2">Acompanhamento</h4>
+<p class="text-on-surface-variant leading-relaxed">Atualizações em tempo real até a indenização. Segurança e transparência em cada etapa do caminho.</p>
+</div>
+</div>
+</section>
+<!-- Emergency Banner -->
+<section class="px-6 pb-12">
+<div class="bg-secondary-container rounded-2xl p-8 flex flex-col items-center text-center shadow-lg shadow-secondary-container/20">
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="support_agent">support_agent</span>
+<h3 class="font-headline font-extrabold text-primary text-xl mb-2">Precisa de guincho agora?</h3>
+<p class="text-on-secondary-container font-medium mb-6">Assistência 24h imediata para sua segurança.</p>
+<a class="bg-primary text-white w-full py-4 rounded-xl font-bold font-label flex items-center justify-center gap-3 active:scale-95 transition-transform" 
+   target="_blank" href="https://wa.me/555199545576?text=Ol%C3%A1%21%20Preciso%20de%20assist%C3%AAncia%2024h%20agora%20mesmo.">
+<span class="material-symbols-outlined text-xl" data-icon="call">call</span>
+                    Acionar Assistência 24h
+                </a>
+</div>
+</section>
+</main>
+  <footer class="bg-[#002743] text-slate-300 w-full border-t border-white/10 mt-12">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-6 py-16">
+      <div class="space-y-6">
+        <div class="text-xl font-bold text-white font-headline">
+          <img src="cropped-logo-las.png" alt="Las Corretora de Seguros"
+            class="h-20 object-contain rounded-xl shadow-md">
+        </div>
+        <p class="text-sm font-body leading-relaxed">Proteção inteligente para o que importa. Tecnologia e humanização
+          unidas para sua segurança.</p>
+        <div class="flex space-x-4">
+          <span class="material-symbols-outlined cursor-pointer hover:text-emerald-400"
+            data-icon="facebook">social_leaderboard</span>
+          <span class="material-symbols-outlined cursor-pointer hover:text-emerald-400" data-icon="camera">camera</span>
+          <span class="material-symbols-outlined cursor-pointer hover:text-emerald-400"
+            data-icon="alternate_email">alternate_email</span>
+        </div>
+      </div>
+      <div class="space-y-6">
+        <h6 class="text-white font-headline font-bold uppercase tracking-widest text-sm">Serviços</h6>
+        <ul class="space-y-3 text-sm">
+          <li><a class="hover:text-emerald-400 transition-colors" href="seguros.html">Seguro Auto</a></li>
+          <li><a class="hover:text-emerald-400 transition-colors" href="seguros.html">Seguro de Vida</a></li>
+          <li><a class="hover:text-emerald-400 transition-colors" href="seguros.html">Seguro Residencial</a></li>
+          <li><a class="hover:text-emerald-400 transition-colors" href="seguros.html">Seguro de Carga</a></li>
+        </ul>
+      </div>
+      <div class="space-y-6">
+        <h6 class="text-white font-headline font-bold uppercase tracking-widest text-sm">Links Úteis</h6>
+        <ul class="space-y-3 text-sm font-label">
+          <li><a class="hover:text-emerald-400 transition-colors" href="sinistros.html">Sinistros</a></li>
+          <li><a class="hover:text-emerald-400 transition-colors" href="#">Privacidade</a></li>
+          <li><a class="hover:text-emerald-400 transition-colors" href="#">Termos de Uso</a></li>
+          <li><a class="hover:text-emerald-400 transition-colors" href="seguros.html#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div class="space-y-6">
+        <h6 class="text-white font-headline font-bold uppercase tracking-widest text-sm">Contato</h6>
+        <p class="text-sm flex items-center"><span class="material-symbols-outlined mr-2 text-emerald-400"
+            data-icon="phone">phone</span> (51) 99199-8131</p>
+        <p class="text-sm flex items-center"><span class="material-symbols-outlined mr-2 text-emerald-400"
+            data-icon="mail">mail</span> administrativo@lasseguros.com.br</p>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 py-8 border-t border-white/5 text-center text-xs font-label">
+      © 2024 Las Corretora de Seguros. Proteção inteligente para o que importa.
+    </div>
+  </footer>
+</body></html>
