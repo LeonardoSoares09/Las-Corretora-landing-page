@@ -4,7 +4,7 @@ const WhatsAppButton = () => {
   return (
     <a
       // Default placeholder link, replace with actual phone number
-      href="https://wa.me/5511999999999" 
+      href="https://wa.me/555199545576?text=Ol%C3%A1%21%20Gostaria%20de%20receber%20uma%20cota%C3%A7%C3%A3o%20de%20seguro."
       target="_blank"
       rel="noopener noreferrer"
       className="fixed bottom-6 right-6 z-50 flex items-center justify-center w-14 h-14 bg-[#25D366] text-white rounded-full shadow-lg hover:bg-[#128C7E] hover:scale-110 transition-all duration-300 group"
