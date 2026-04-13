@@ -155,6 +155,49 @@ export default function Home() {
             </div>
           </section>
 
+          {/* Consorcio PortoBank Promo */}
+          <section className="pb-24 pt-8 max-w-7xl mx-auto px-6">
+            <div className="bg-gradient-to-br from-[#002f6c] to-[#004f9e] rounded-3xl p-8 md:p-12 shadow-2xl relative overflow-hidden flex flex-col md:flex-row items-center gap-8 border border-white/10">
+              <div className="absolute top-0 right-0 p-8 opacity-10 transform translate-x-4 -translate-y-4">
+                <span className="material-symbols-outlined text-9xl">maps_home_work</span>
+              </div>
+              <div className="relative z-10 flex-1 text-white space-y-6">
+                <div className="flex items-center gap-2 mb-2">
+                  <span className="material-symbols-outlined text-3xl">account_balance</span>
+                  <span className="text-xl font-bold font-headline tracking-wide">Consórcio PortoBank</span>
+                </div>
+                
+                <h2 className="text-4xl md:text-5xl font-extrabold font-headline leading-tight tracking-tight">
+                  Cuidado que transforma sonho em <span className="text-blue-200">conquista.</span>
+                </h2>
+                
+                <p className="text-xl font-medium text-white/90">
+                  Parcelas 45% menores até a contemplação
+                </p>
+
+                <div className="flex flex-wrap gap-4 pt-2">
+                  <span className="px-5 py-2 rounded-full font-bold font-label text-sm border-2 border-white text-white">sem entrada</span>
+                  <span className="px-5 py-2 rounded-full font-bold font-label text-sm border-2 border-white text-white">sem juros</span>
+                </div>
+
+                <div className="bg-white text-[#002f6c] px-6 py-4 rounded-xl inline-block shadow-lg font-bold font-headline mt-6 relative">
+                  <span className="absolute -top-3 -right-3 text-2xl">✨</span>
+                  Cliente Porto tem <br />
+                  <span className="text-blue-600 text-2xl font-black leading-tight">10% de DESCONTO</span> <br />
+                  na taxa administrativa!!!
+                </div>
+              </div>
+
+              <div className="relative z-10 md:w-auto flex flex-col pl-0 mt-8 md:mt-0 w-full md:w-fit">
+                <a href="https://wa.me/555199545576?text=Ol%C3%A1%21%20Gostaria%20de%20fazer%20meu%20cons%C3%B3rcio%20da%20PortoBank%20com%20voc%C3%AAs." target="_blank" rel="noopener noreferrer" 
+                  className="bg-secondary text-on-secondary px-8 py-5 rounded-xl font-extrabold font-headline text-lg shadow-xl shadow-secondary/20 hover:scale-105 transition-transform text-center flex items-center justify-center gap-2">
+                  Faça seu consórcio conosco
+                  <span className="material-symbols-outlined">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </section>
+
           {/* Benefits Grid */}
           <section className="bg-primary py-24">
             <div className="max-w-7xl mx-auto px-6">
