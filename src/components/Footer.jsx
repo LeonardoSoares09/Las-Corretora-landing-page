@@ -90,7 +90,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="max-w-7xl mx-auto px-6 py-8 border-t border-white/5 text-center text-xs font-label">
-        © 2024 Las Corretora de Seguros. Proteção inteligente para o que importa.
+        © 2026 Las Corretora de Seguros. Proteção inteligente para o que importa.
       </div>
     </footer>
   );

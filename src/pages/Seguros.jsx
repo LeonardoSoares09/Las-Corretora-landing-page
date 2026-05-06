@@ -30,7 +30,7 @@ export default function Seguros() {
 
           {/* Specialized Section (ANTT) */}
           <section className="py-24 bg-surface-container-low">
-            <div className="max-w-7xl mx-auto px-8">
+            <div className="max-w-7xl mx-auto px-6">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <div className="lg:col-span-5 relative">
                   <div className="aspect-square rounded-full overflow-hidden border-[16px] border-surface-container-highest shadow-2xl">
@@ -68,7 +68,7 @@ export default function Seguros() {
 
           {/* Services List */}
           <section className="py-32 bg-background">
-            <div className="max-w-7xl mx-auto px-8">
+            <div className="max-w-7xl mx-auto px-6">
               <div className="mb-20 text-center">
                 <h2 className="text-4xl font-headline font-bold text-primary tracking-tight mb-4">Portfólio de Proteção</h2>
                 <div className="h-1.5 w-24 bg-secondary-container mx-auto rounded-full"></div>
@@ -125,7 +125,7 @@ export default function Seguros() {
                   <span className="absolute -top-3 -right-3 text-2xl">✨</span>
                   Cliente Porto tem <br />
                   <span className="text-blue-600 text-2xl font-black leading-tight">10% de DESCONTO</span> <br />
-                  na taxa administrativa!!!
+                  na taxa administrativa!
                 </div>
               </div>
 
@@ -141,7 +141,7 @@ export default function Seguros() {
 
           {/* Contact and Location Section */}
           <section id="contato" className="py-32 bg-surface-container-lowest">
-            <div className="max-w-7xl mx-auto px-8">
+            <div className="max-w-7xl mx-auto px-6">
               <div className="flex flex-col lg:flex-row gap-20">
                 <div className="lg:w-1/2">
                   <h2 className="text-4xl md:text-5xl font-headline font-bold text-primary tracking-tight mb-8">Ficou com alguma dúvida? Fale conosco.</h2>

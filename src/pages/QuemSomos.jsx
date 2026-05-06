@@ -17,7 +17,7 @@ export default function QuemSomos() {
             </div>
             <div className="container mx-auto px-8 relative z-10">
               <div className="max-w-3xl">
-                <span className="inline-block py-1 px-3 bg-secondary-container text-on-secondary-container rounded-sm text-xs font-bold uppercase tracking-widest font-label mb-6">Excelência &amp; Proteção</span>
+                <span className="inline-block py-1 px-3 bg-secondary-container text-on-secondary-container rounded-sm text-xs font-bold uppercase tracking-widest font-label mb-6">Excelência & Proteção</span>
                 <h1 className="text-5xl md:text-7xl text-white font-extrabold tracking-tight leading-tight mb-8">
                   Sobre a Las Seguros
                 </h1>
@@ -30,7 +30,7 @@ export default function QuemSomos() {
 
           {/* Introduction Section */}
           <section className="py-24 bg-surface">
-            <div className="container mx-auto px-8">
+            <div className="container mx-auto px-6">
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                 <div className="relative group">
                   <div className="absolute -top-6 -left-6 w-32 h-32 bg-secondary-container opacity-20 rounded-full blur-3xl"></div>
@@ -72,7 +72,7 @@ export default function QuemSomos() {
 
           {/* Structure & Team */}
           <section className="py-24 bg-surface-container-low">
-            <div className="container mx-auto px-8">
+            <div className="container mx-auto px-6">
               <div className="mb-16 text-center">
                 <h2 className="text-4xl text-primary font-bold tracking-tight mb-4">Estrutura completa para garantir suporte total</h2>
                 <p className="text-on-surface-variant max-w-2xl mx-auto">Departamentos especializados trabalhando de forma integrada para uma experiência sem fricções.</p>
@@ -97,7 +97,7 @@ export default function QuemSomos() {
 
           {/* Differentials */}
           <section className="py-24 bg-surface">
-            <div className="container mx-auto px-8">
+            <div className="container mx-auto px-6">
               <div className="flex flex-wrap justify-center gap-12 md:gap-24">
                 {[
                   { icon: 'public', title: 'Atendimento em todo o Brasil', desc: 'Presença nacional com suporte local onde quer que você esteja.' },
@@ -118,7 +118,7 @@ export default function QuemSomos() {
 
           {/* CTA Section */}
           <section className="py-20">
-            <div className="container mx-auto px-8">
+            <div className="container mx-auto px-6">
               <div className="bg-primary-container rounded-xl overflow-hidden relative p-12 md:p-20 text-center">
                 <div className="absolute top-0 right-0 w-64 h-64 bg-secondary opacity-10 rounded-full -mr-32 -mt-32 blur-3xl"></div>
                 <div className="relative z-10">

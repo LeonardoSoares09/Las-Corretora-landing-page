@@ -3,7 +3,6 @@ import React from 'react';
 const WhatsAppButton = () => {
   return (
     <a
-      // Default placeholder link, replace with actual phone number
       href="https://wa.me/555199545576?text=Ol%C3%A1%21%20Gostaria%20de%20receber%20uma%20cota%C3%A7%C3%A3o%20de%20seguro."
       target="_blank"
       rel="noopener noreferrer"

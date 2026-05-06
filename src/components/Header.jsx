@@ -71,6 +71,7 @@ export default function Header({ variant = 'light' }) {
           className="md:hidden text-on-surface"
           onClick={() => setMobileOpen(!mobileOpen)}
           aria-label="Menu"
+          aria-expanded={mobileOpen}
         >
           <span className="material-symbols-outlined text-3xl">
             {mobileOpen ? 'close' : 'menu'}

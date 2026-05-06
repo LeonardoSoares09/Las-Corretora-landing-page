@@ -34,7 +34,7 @@ export default function Sinistros() {
               { icon: 'clinical_notes', title: 'Outros Sinistros', subtitle: 'Morte, Viagem, etc.', msg: 'Ol%C3%A1%21%20Preciso%20reportar%20um%20sinistro.' },
             ].map((card) => (
               <a key={card.title} href={`https://wa.me/555199545576?text=${card.msg}`} target="_blank" rel="noopener noreferrer"
-                className="block bg-surface-container-high p-6 rounded-xl flex items-center justify-between group active:scale-95 hover:brightness-105 transition-all shadow-sm hover:shadow-md cursor-pointer">
+                className="flex items-center justify-between bg-surface-container-high p-6 rounded-xl group active:scale-95 hover:brightness-105 transition-all shadow-sm hover:shadow-md cursor-pointer">
                 <div className="flex items-center gap-5">
                   <div className="w-14 h-14 bg-white rounded-full flex items-center justify-center text-primary shadow-sm">
                     <span className="material-symbols-outlined text-3xl">{card.icon}</span>
@@ -50,23 +50,25 @@ export default function Sinistros() {
           </section>
 
           {/* Process Section */}
-          <section className="py-20 px-6 bg-surface">
-            <h2 className="font-headline text-2xl font-extrabold text-primary mb-12">Como funciona nosso amparo</h2>
-            <div className="space-y-12 relative">
-              <div className="absolute left-4 top-4 bottom-4 w-px bg-outline-variant/30"></div>
-              {[
-                { num: '1', title: 'Aviso', desc: 'Informe online ou por telefone. Um processo ágil começa com a clareza das informações.' },
-                { num: '2', title: 'Acolhimento', desc: 'Gestão de documentos por nosso time de especialistas. Analisamos cada detalhe com precisão técnica.' },
-                { num: '3', title: 'Acompanhamento', desc: 'Atualizações em tempo real até a indenização. Segurança e transparência em cada etapa do caminho.' },
-              ].map((step) => (
-                <div key={step.num} className="relative pl-12">
-                  <div className="absolute left-0 top-0 w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center z-10">
-                    <span className="text-on-secondary-container font-bold text-sm font-label">{step.num}</span>
+          <section className="py-20 bg-surface">
+            <div className="max-w-4xl mx-auto px-6">
+              <h2 className="font-headline text-2xl font-extrabold text-primary mb-12">Como funciona nosso amparo</h2>
+              <div className="space-y-12 relative">
+                <div className="absolute left-4 top-4 bottom-4 w-px bg-outline-variant/30"></div>
+                {[
+                  { num: '1', title: 'Aviso', desc: 'Informe online ou por telefone. Um processo ágil começa com a clareza das informações.' },
+                  { num: '2', title: 'Acolhimento', desc: 'Gestão de documentos por nosso time de especialistas. Analisamos cada detalhe com precisão técnica.' },
+                  { num: '3', title: 'Acompanhamento', desc: 'Atualizações em tempo real até a indenização. Segurança e transparência em cada etapa do caminho.' },
+                ].map((step) => (
+                  <div key={step.num} className="relative pl-12">
+                    <div className="absolute left-0 top-0 w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center z-10">
+                      <span className="text-on-secondary-container font-bold text-sm font-label">{step.num}</span>
+                    </div>
+                    <h4 className="font-headline font-bold text-primary text-lg mb-2">{step.title}</h4>
+                    <p className="text-on-surface-variant leading-relaxed">{step.desc}</p>
                   </div>
-                  <h4 className="font-headline font-bold text-primary text-lg mb-2">{step.title}</h4>
-                  <p className="text-on-surface-variant leading-relaxed">{step.desc}</p>
-                </div>
-              ))}
+                ))}
+              </div>
             </div>
           </section>
 
